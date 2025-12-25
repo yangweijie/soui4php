@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="SimpleTest" file="/Volumes/data/git/php/soui4php/tests/SimpleTest.php" tests="2" assertions="3" errors="0" failures="0" skipped="0" time="0.013865">
+    <testcase name="testBasicFunctionality" file="/Volumes/data/git/php/soui4php/tests/SimpleTest.php" line="9" class="SimpleTest" classname="SimpleTest" assertions="2" time="0.011957"/>
+    <testcase name="testPlatformManagerExists" file="/Volumes/data/git/php/soui4php/tests/SimpleTest.php" line="16" class="SimpleTest" classname="SimpleTest" assertions="1" time="0.001908"/>
+  </testsuite>
+</testsuites>

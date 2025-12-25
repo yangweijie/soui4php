@@ -1,0 +1,591 @@
+<!-- Copyright (c) Microsoft Corporation. All rights reserved. -->
+<html dir="LTR">
+
+<head>
+    <title>SOUI Ӧ�ó�����</title>
+    <meta name="vs_targetSchema" content="http://schemas.microsoft.com/intellisense/ie5">
+    <meta http-equiv="Content-Type" content="text/html; charset=gb2312">
+    <meta http-equiv="MSThemeCompatible" content="Yes">
+    <link id="LINKURL" rel="stylesheet" href="../../2052/NewStyles.css">
+
+    <!-- SYMBOL ������������û�������ŵ�Ĭ��ֵ��-->
+    <symbol name='WIZARD_DIALOG_TITLE' type="text" value='ʹ��SOUI��������Ӧ��'></symbol>
+    <symbol name='CHECKBOX_TRANSLATOR_SUPPORT' type=checkbox value=false></symbol>
+    <symbol name='CHECKBOX_DYNAMIC_TRANSLATOR_SUPPORT' type=checkbox value=false></symbol>
+    <symbol name='CHECKBOX_USE_LUA' type=checkbox value=false></symbol>
+    <symbol name='CHECKBOX_SHELLNOTIFYICON' type=checkbox value=false></symbol>
+    <symbol name='CHECKBOX_MINIMIZE_BOX' type=checkbox value=true></symbol>
+    <symbol name='CHECKBOX_MAXIMIZE_BOX' type=checkbox value=true></symbol>
+    <symbol name='CHECKBOX_MAXIMIZED' type=checkbox value=false></symbol>
+    <symbol name='RADIO_RANDER_GDI' type=radio value=true></symbol>
+    <symbol name='RADIO_RANDER_SKIA' type=radio value=false></symbol>
+    <SYMBOL NAME="ResLoaderType" TYPE=num VALUE=0></SYMBOL>
+    <symbol name='project_name' type="text" value='project'></symbol>
+    <symbol name='SOURCE_FILTER' type="text" value='cpp;c;cxx;def;odl;idl;hpj;bat;asm'></symbol>
+    <symbol name='HEADER_FILTER' type="text" value='h;hpp;hxx;hm;inl;inc'></symbol>
+    <symbol name='RESOURCE_FILTER' type="text" value='rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;jpg;jpeg;jpe;manifest'></symbol>
+    <symbol name='SOUIRES_FILTER' type="text" value='idx;xml;png;gif;jpg;ico;lua;bmp'></symbol>
+    <!-- ������ʽ��-->
+    <symbol name="WIN_STYLES_TAB" type="radio" value="false"></symbol>
+    <symbol name="WIN_STYLES_DLG" type="radio" value="true"></symbol>
+    <!-- ϵͳ��Դ���뵽EXE�С�-->
+    <symbol name='CHECKBOX_SYSRES_BUILTIN' type=checkbox value=false></symbol>
+    <symbol name='CHECKBOX_RES_PACK_ONLAY_RELEASE' type=checkbox value=true></symbol>
+    <!-- �����ڰ�͸����-->
+    <symbol name='CHECKBOX_TRANSLUCENT' type=checkbox value=true></symbol>
+    <!--����ѡ��-->
+    <SYMBOL NAME="UNICODE_32" TYPE=select-one VALUE=1></SYMBOL>
+    <SYMBOL NAME="WCHAR_32" TYPE=select-one VALUE=1></SYMBOL>
+    <SYMBOL NAME="MT_32" TYPE=select-one VALUE=1></SYMBOL>
+    <SYMBOL NAME="SUPPORT_XP_32" TYPE="select-one" VALUE="0"></SYMBOL>
+    <SYMBOL NAME="DYNAMIC_SOUI_32" TYPE="select-one" VALUE="0"></SYMBOL>
+    <SYMBOL NAME="SOUI_ENABLE_CORE_LIB_32" TYPE="select-one" VALUE="0"></SYMBOL>
+    <SYMBOL NAME="SOUI_ENABLE_COM_LIB_32" TYPE="select-one" VALUE="0"></SYMBOL>
+
+    <SYMBOL NAME="UNICODE_64" TYPE=select-one VALUE=1></SYMBOL>
+    <SYMBOL NAME="WCHAR_64" TYPE=select-one VALUE=1></SYMBOL>
+    <SYMBOL NAME="MT_64" TYPE=select-one VALUE=1></SYMBOL>
+    <SYMBOL NAME="SUPPORT_XP_64" TYPE="select-one" VALUE="0"></SYMBOL>
+    <SYMBOL NAME="DYNAMIC_SOUI_64" TYPE="select-one" VALUE="0"></SYMBOL>
+    <SYMBOL NAME="SOUI_ENABLE_CORE_LIB_64" TYPE="select-one" VALUE="0"></SYMBOL>
+    <SYMBOL NAME="SOUI_ENABLE_COM_LIB_64" TYPE="select-one" VALUE="0"></SYMBOL>
+
+    <symbol name="APP_TITLE" type="string" value=""></symbol>
+
+    <style type="text/css">
+        body {
+            background-image: url(../../Images/leftbanner2.png);
+            background-repeat: no-repeat;
+        }
+    </style>
+</head>
+
+<body bgcolor="BUTTONFACE" topmargin="0" leftmargin="0" rightmargin="0" bottommargin="0" onload="InitDocument(document);" onkeydown="if (!bValidating) OnKey();" onkeypress="if (!bValidating) OnPress();">
+
+    <table class="ONE" height="100%" width="100%" border="0" cellpadding="0" cellspacing="0">
+        <col class="LinkPane">
+        <col>
+
+        <!--OPEN OF INTRODUCTORY INFORMATION TABLE//-->
+        <tr valign="TOP">
+            <td height="79" width="100%" colspan="2">
+                <table class="TWO" border="0" cellpadding="0" cellspacing="0">
+                    <col width="12">
+                    <col>
+                    <col width="12">
+                    <tr>
+                        <td valign="TOP" height="12" width="12">
+                            &nbsp;
+
+                        </td>
+
+                        <td valign="TOP" height="12">
+                            &nbsp;
+
+                        </td>
+
+                        <td valign="TOP" height="12" width="12">
+                            &nbsp;
+
+                        </td>
+
+                        <td class="IMAGE" valign="BOTTOM" width="110" rowspan="2">
+                            <div class="SMALLA" id="Layer0">
+                                <img class="SMALLEST" src="..\..\Images\MFC_Color.gif" width="63" height="63" alt="" border="0">
+                            </div>
+                        </td>
+
+                        <td valign="TOP" height="12" width="6" rowspan="2">
+                            &nbsp;
+
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td valign="TOP" height="65" width="12">
+                            &nbsp;
+
+                        </td>
+
+                        <td valign="TOP" height="65">
+                            <h4 class="HEAD" id="HEAD">��ӭʹ��SOUI Ӧ�ó�����</h4>
+                            <p class="SUBHEAD" id="SUBHEAD">���򵼽�ʹ����ָ������������һ�� SOUI Ӧ�ó�����Ŀ��</p>
+                        </td>
+                        <td valign="TOP" height="65" width="12">
+                            &nbsp;
+
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td valign="TOP" class="RULE" colspan="5" height="2">
+                            <table border="0" width="100%" height="1" cellpadding="0" cellspacing="0">
+                                <tr valign="TOP">
+                                    <td height="1" width="100%" bgcolor="BUTTONSHADOW"></td>
+                                    <td height="1" width="1" bgcolor="WINDOW"></td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <!--CLOSE OF INTRODUCTORY INFORMATION TABLE//-->
+        <!--OPEN OF NAVIGATION, CONTENT, AND BUTTON TABLES//-->
+        <tr valign="TOP">
+            <td class="Three" valign="TOP" height="100%" width="100%">
+                <table class="fixedSize" height="100%" width="100%" border="0" cellpadding="0" cellspacing="0">
+                    <tr valign="TOP">
+                        <td class="threeCustom" valign="TOP">
+                            <!--OPEN OF NAVIGATION TABLE//-->
+
+                            <table class="THREE" border="0" cellpadding="0" cellspacing="0">
+                                <col width="12">
+                                <col>
+                                <col width="1">
+                                <tr>
+                                    <td valign="TOP" colspan="3" height="12">
+                                        &nbsp;
+
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td valign="TOP" height="100%">
+                                        &nbsp;
+
+                                    </td>
+                                    <td valign="TOP" height="100%">
+                                        <!--OPEN OF NAVIGATIONAL LINKS//-->
+
+                                        <div class="LINKSELECTED">
+                                            <span class="VERTLINE1">
+                                                <img src="../../2052/Images/spacer.gif" width="1" height="1" alt="" border="0">
+                                            </span>
+                                            <span class="HORILINE1">
+                                                <table width="167" height="100%" border="0" cellpadding="0" cellspacing="0">
+                                                    <tr valign="TOP">
+                                                        <td class="DOTTEDLINE" height="1"></td>
+                                                    </tr>
+                                                    <tr valign="TOP">
+                                                        <td height="100%">
+                                                            <img src="../../2052/Images/spacer.gif" width="1" height="1" alt="" border="0">
+                                                        </td>
+                                                    </tr>
+                                                    <tr valign="TOP">
+                                                        <td class="DOTTEDLINE" height="1"></td>
+                                                    </tr>
+                                                </table>
+                                            </span>
+                                            <table width="160" height="28" border="0" cellpadding="0" cellspacing="0" class="LINKTEXTSELECTED">
+                                                <tr valign="MIDDLE">
+                                                    <td width="100%">
+                                                        <span id="Default" title="�鿴��ѡ���ݵĸ�����">����</span>
+                                                    </td>
+                                                    <td width="4">
+                                                        <img src="../../2052/Images/spacer.gif" height="1" width="1">
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </div>
+
+                                        <div class="LINK">
+                                            <table width="100%" height="28" border="0" cellpadding="0" cellspacing="0" class="LINKTEXT">
+                                                <tr valign="MIDDLE">
+                                                    <td width="100%">
+                                                        <span class="ACTIVELINK" id="AppType" title="ΪӦ�ó���ָ�����ڣ�������ʽѡ�" onclick="Next(document, 'AppType.htm');" tabindex="1">Ӧ�ó�������</span>
+                                                    </td>
+                                                    <td width="4">
+                                                        <img src="../../2052/Images/spacer.gif" height="1" width="1">
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </div>
+
+                                        <div class="LINK">
+                                            <table width="100%" height="28" border="0" cellpadding="0" cellspacing="0" class="LINKTEXT">
+                                                <tr valign="MIDDLE">
+                                                    <td width="100%">
+                                                        <span class="ACTIVELINK" id="UIFeatures" title="ָ������Ӧ�ó�����۵�ѡ�" onclick="Next(document, 'UIFeatures.htm');" tabindex="2">�û����湦��</span>
+                                                    </td>
+                                                    <td width="4">
+                                                        <img src="../../2052/Images/spacer.gif" height="1" width="1">
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </div>
+
+                                        <div class="LINK">
+                                            <table width="100%" height="28" border="0" cellpadding="0" cellspacing="0" class="LINKTEXT">
+                                                <tr valign="MIDDLE">
+                                                    <td width="100%">
+                                                        <span class="ACTIVELINK" id="Advanced" title="ָ��������Ӧ�ó����еĸ���֧�֡�" onclick="Next(document, 'Advanced.htm');" tabindex="3">�߼�����</span>
+                                                    </td>
+                                                    <td width="4">
+                                                        <img src="../../2052/Images/spacer.gif" height="1" width="1">
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </div>
+
+                                        <div class="LINK">
+                                            <table width="100%" height="28" border="0" cellpadding="0" cellspacing="0" class="LINKTEXT">
+                                                <tr valign="MIDDLE">
+                                                    <td width="100%">
+                                                        <span class="ACTIVELINK" id="ProjectOption" title="ָ��������ı���ѡ�" onclick="Next(document, 'ProjectOption.htm');" tabindex="4">����ѡ��</span>
+                                                    </td>
+                                                    <td width="4">
+                                                        <img src="../../2052/Images/spacer.gif" height="1" width="1">
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </div>
+                                        <!--CLOSE OF NAVIGATIONAL LINKS//-->
+                                    </td>
+                                    <td width="1">
+                                        <div class="VERTLINE">
+                                            <img src="../../2052/Images/spacer.gif" width="1" height="1" alt="" border="0">
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+
+                <!--CLOSE OF NAVIGATION TABLE//-->
+            </td>
+
+            <td valign="TOP" height="100%">
+                <!--OPEN OF CONTENT AND BUTTON TABLE//-->
+
+                <table class="ONE" border="0" cellpadding="0" cellspacing="0">
+                    <col width="100%">
+                    <tr valign="TOP">
+                        <td height="100%">
+                            <!--OPEN OF CONTENT//-->
+
+                            <table class="CONTENT" border="0" cellpadding="0" cellspacing="0">
+                                <col width="12">
+                                <col width="100%">
+                                <col width="12">
+                                <tr>
+                                    <td valign="TOP" height="12" colspan="3">
+                                        &nbsp;
+
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td valign="TOP" width="12">
+                                        &nbsp;
+
+                                    </td>
+                                    <td valign="TOP">
+                                        <span class="ItemTextTop" id="PROJECT_SETTINGS">��Щ�ǵ�ǰ��Ŀ����: </span>
+
+                                        <ul>
+                                            <li class="LIST">
+                                                <span class="SideBtnHidden" id="WIN_STYTLE_SUMMARY" title="">
+                                                    <label for="WIN_STYTLE_SUMMARY"></label>
+                                                </span>
+                                            </li>
+                                            <li class="LIST">
+                                                <span class="SideBtnHidden" id="APP_RANDER_SUMMARY" title="">
+                                                    <label for="APP_RANDER_SUMMARY"></label>
+                                                </span>
+                                            </li>
+                                            <li class="LIST">
+                                                <span class="SideBtnHidden" id="TRANSLATOR_SUMMARY" title="">
+                                                    <label for="TRANSLATOR_SUMMARY"></label>
+                                                </span>
+                                            </li>
+                                            <li class="LIST">
+                                                <span class="SideBtnHidden" id="SYSRES_SUMMARY" title="">
+                                                    <label for="SYSRES_SUMMARY"></label>
+                                                </span>
+                                            </li>
+                                            <li class="LIST">
+                                                <span class="SideBtnHidden" id="USERRES_SUMMARY" title="">
+                                                    <label for="USERRES_SUMMARY"></label>
+                                                </span>
+                                            </li>
+                                            <li class="LIST">
+                                                <span class="SideBtnHidden" id="TRANSLUCENT_SUMMARY" title="">
+                                                    <label for="TRANSLUCENT_SUMMARY"></label>
+                                                </span>
+                                            </li>
+
+                                        </ul>
+
+                                        <span class="ItemText" id="FinishText">����һ�����е�������ɡ�<b></b>�����ܵ�ǰ���á�</span>
+
+                                        <p class="ElementSpacer2">&nbsp;</p>
+
+                                        <span class="ItemText" id="README_REMINDER" title="">������Ŀ������ĸ���Ŀ�� readme.txt �ļ����˽��й���Ŀ���ܺ������ɵ��ļ�����Ϣ��</span>
+                                    </td>
+
+                                </tr>
+                            </table>
+
+                            <!--CLOSE OF CONTENT//-->
+                        </td>
+                    </tr>
+                    <tr valign="BOTTOM">
+                        <td>
+                            <!--OPEN OF BUTTON HTML//-->
+
+                            <table border="0" cellpadding="0" cellspacing="0">
+                                <col width="12">
+                                <col>
+                                <col width="75">
+                                <col width="4">
+                                <col width="75">
+                                <col width="4">
+                                <col width="75">
+                                <col width="12">
+                                <tr>
+                                    <td valign="TOP" class="RULE" colspan="8" height="2">
+                                        <table border="0" width="100%" height="1" cellpadding="0" cellspacing="0">
+                                            <tr valign="TOP">
+                                                <td height="1" width="100%" bgcolor="BUTTONSHADOW"></td>
+                                                <td height="1" width="1" bgcolor="WINDOW"></td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td valign="TOP" height="11" colspan="8">
+                                        &nbsp;
+
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td valign="MIDDLE" height="23" width="12">
+                                        &nbsp;
+
+                                    </td>
+                                    <td valign="TOP" height="23">
+                                        &nbsp;
+
+                                    </td>
+                                    <td valign="MIDDLE" height="23" width="75">
+                                        <button class="BUTTONS" id="FinishBtn" onclick="OnFinish(document);">���</button>
+                                    </td>
+                                    <td valign="MIDDLE" height="23" width="4">
+                                        &nbsp;
+
+                                    </td>
+                                    <td valign="MIDDLE" height="23" width="75">
+                                        <button class="BUTTONS" id="CancelBtn" onclick="window.external.Finish(document, 'cancel');">ȡ��</button>
+                                    </td>
+                                    <td valign="MIDDLE" height="23" width="4">
+                                        &nbsp;
+
+                                    </td>
+                                    <td valign="MIDDLE" height="23" width="75">
+                                        <button class="BUTTONS" id="HelpBtn" onclick="window.external.OnHelp('vc.appwiz.mfc.exe.overview');">����</button>
+                                    </td>
+                                    <td valign="MIDDLE" height="23" width="12">
+                                        &nbsp;
+
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td valign="TOP" height="12" colspan="8">
+                                        &nbsp;
+
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <!--CLOSE OF BUTTON HTML//-->
+                        </td>
+                    </tr>
+                </table>
+
+                <!--CLOSE OF NAVIGATION, CONTENT, AND BUTTON TABLES//-->
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
+
+<script language="JSCRIPT">
+
+    var tab_array = new Array();
+    tab_array[0] = Default;
+    tab_array[1] = AppType;
+    tab_array[2] = UIFeatures;
+    tab_array[3] = Advanced;
+    tab_array[4] = ProjectOption;
+
+    function InitControls() {
+        if (window.external.FindSymbol("RADIO_RANDER_GDI")) {
+            L_REN_Text = "ʹ��GDI��Ⱦ�����ɳ����С��";
+            APP_RANDER_SUMMARY.innerText = L_REN_Text;
+        }
+        else {
+            L_REN_Text = "ʹ��SKIA��Ⱦ�������и����ִ���ٶȣ�";
+            APP_RANDER_SUMMARY.innerText = L_REN_Text;
+        }
+        if (window.external.FindSymbol("WIN_STYLES_TAB")) {
+            L_WIN_Text = "ʹ��ѡ�ʽ����";
+            WIN_STYTLE_SUMMARY.innerText = L_WIN_Text;
+        }
+        else {
+            L_WIN_Text = "ʹ�ó�����ʽ����";
+            WIN_STYTLE_SUMMARY.innerText = L_WIN_Text;
+        }
+        if (window.external.FindSymbol("CHECKBOX_TRANSLATOR_SUPPORT")) {
+            L_TRA_Text = "֧�����Է���";
+            TRANSLATOR_SUMMARY.innerText = L_TRA_Text;
+        }
+        else {
+            L_TRA_Text = "��ʹ�����Է���";
+            TRANSLATOR_SUMMARY.innerText = L_TRA_Text;
+        }
+
+        if (window.external.FindSymbol("CHECKBOX_SYSRES_BUILTIN")) {
+            L_SYSRES_Text = "��ϵͳ��Դ���뵽EXE��";
+            SYSRES_SUMMARY.innerText = L_SYSRES_Text;
+        }
+        else {
+            L_SYSRES_Text = "��ϵͳ��ԴDLL�м���ϵͳ��Դ";
+            SYSRES_SUMMARY.innerText = L_SYSRES_Text;
+        }
+
+        if (window.external.FindSymbol("CHECKBOX_RES_PE")) {
+            L_USERRES_Text = "���û���Դ���뵽EXE��";
+            USERRES_SUMMARY.innerText = L_USERRES_Text;
+        }
+        else {
+            L_USERRES_Text = "�����û���Դ���뵽EXE�У�Ĭ�Ϲ��̴��ļ�������Դ��";
+            USERRES_SUMMARY.innerText = L_USERRES_Text;
+        }
+
+        if (window.external.FindSymbol("CHECKBOX_TRANSLUCENT")) {
+            L_SYSRES_Text = "�����ڰ�͸�����������������Ϸ����洰�ڣ���IE�ؼ���";
+            TRANSLUCENT_SUMMARY.innerText = L_SYSRES_Text;
+        }
+        else {
+            L_SYSRES_Text = "�����ڲ�͸�����������������Ϸ����洰�ڣ���IE�ؼ���";
+            TRANSLUCENT_SUMMARY.innerText = L_SYSRES_Text;
+        }       
+    }
+
+    function LoadConfig(configFile,bX64)
+    {
+            var keyValue = {};
+			keyValue["UNICODE"] = 1;//unicode
+			keyValue["WCHAR"] = 1;//wchar
+			keyValue["MT"] = 1;//static linked to CRT
+            keyValue["SUPPORT_XP"] = 0;//dont support XP
+            keyValue["DYNAMIC_SOUI"] = 1;
+            keyValue["SOUI_ENABLE_CORE_LIB"] = 0;
+            keyValue["SOUI_ENABLE_COM_LIB"] = 0;
+        try {
+            var fso = new ActiveXObject("Scripting.FileSystemObject");
+            var reg2 = /(\w+)=(\d+)/;
+            if (fso.FileExists(configFile)) {
+                var f = fso.OpenTextFile(configFile, 1);
+                var s = "";
+                while (!f.AtEndOfStream) {
+                    s = f.ReadLine();
+                    s.replace(reg2, function (a, b, c) {
+                        keyValue[b] = c;
+                    });
+                    }
+                f.Close();
+            }
+        }
+        catch (e) {
+            //throw e;
+        }
+       if (bX64) {
+                window.external.AddSymbol('UNICODE_64', keyValue["UNICODE"]);
+                window.external.AddSymbol('WCHAR_64', keyValue["WCHAR"]);
+                window.external.AddSymbol('MT_64', keyValue["MT"]);
+                window.external.AddSymbol('SUPPORT_XP_64', keyValue["SUPPORT_XP"]);
+                window.external.AddSymbol('DYNAMIC_SOUI_64', keyValue["DYNAMIC_SOUI"]);
+                window.external.AddSymbol('SOUI_ENABLE_CORE_LIB_64', keyValue["SOUI_ENABLE_CORE_LIB"]);
+                window.external.AddSymbol('SOUI_ENABLE_COM_LIB_64', keyValue["SOUI_ENABLE_COM_LIB"]);
+            }
+            else {
+                window.external.AddSymbol('UNICODE_32', keyValue["UNICODE"]);
+                window.external.AddSymbol('WCHAR_32', keyValue["WCHAR"]);
+                window.external.AddSymbol('MT_32', keyValue["MT"]);
+                window.external.AddSymbol('SUPPORT_XP_32', keyValue["SUPPORT_XP"]);
+                window.external.AddSymbol('DYNAMIC_SOUI_32', keyValue["DYNAMIC_SOUI"]);
+                window.external.AddSymbol('SOUI_ENABLE_CORE_LIB_32', keyValue["SOUI_ENABLE_CORE_LIB"]);
+                window.external.AddSymbol('SOUI_ENABLE_COM_LIB_32', keyValue["SOUI_ENABLE_COM_LIB"]);
+            }
+    }
+
+    // ����һ����ʼ��ҳ��ĺ�����ʾ��
+    //
+    function InitDocument(document) {
+        setDirection();
+
+        if (window.external.FindSymbol('DOCUMENT_FIRST_LOAD')) {
+            // �˺������������ SYMBOL
+            // �����ָ����ֵ����Ĭ�Ϸ���
+            //
+            window.external.SetDefaults(document);
+            //���ļ����ر���ѡ��
+
+            var wsh = new ActiveXObject("WScript.Shell");
+            var strConfigPath32 = wsh.Environment("system").Item("SOUI4_INSTALL_32");
+            var strConfigFile32 = strConfigPath32 + '\\include\\config\\build.cfg';
+            LoadConfig(strConfigFile32,false);
+            var strConfigPath64 = wsh.Environment("system").Item("SOUI4_INSTALL_64");
+            var strConfigFile64 = strConfigPath64 + '\\include\\config\\build.cfg';
+            LoadConfig(strConfigFile64,true);
+        }
+
+        // �����ĵ����ú��ʵ�
+        // ����ֵ��ʼ���ؼ�
+        //
+        window.external.Load(document);
+        InitControls();
+    }
+
+    // ����򵼶��� 1 ҳ�����
+    // �����������ָ����ҳ
+    //
+    function Next(document, linkto) {
+        window.external.Next(document, linkto);
+    }
+
+    // ����һ�����û�����"���"ʱ
+    // �����õĺ�����ʾ��
+    //
+    function OnFinish(document) {
+        OnWizFinish(document);
+    }
+
+</script>
+
+<script id="INCLUDE_SCRIPT" language="JSCRIPT"></script>
+
+<script id="INCLUDE_COMMON" language="JSCRIPT"></script>
+
+<!--
+Common.js ��һ���ű��ļ������а�����ʹ�õ� Helper
+���������Ҫ�� Html �ű�������Щ
+��������������С�
+//-->
+
+<script>    
+   /* var strPath = window.external.FindSymbol("PRODUCT_INSTALLATION_DIR");
+    strPath += "VCWizards/";
+    strPath += window.external.GetHostLocale();
+    var strScriptPath = strPath + "/Script.js";
+    var strCommonPath = strPath + "/Common.js";
+    document.scripts("INCLUDE_SCRIPT").src = strScriptPath;
+    document.scripts("INCLUDE_COMMON").src = strCommonPath;*/
+    document.scripts("INCLUDE_SCRIPT").src = " ../../2052/Script.js";
+    document.scripts("INCLUDE_COMMON").src = " ../../2052/Common.js";
+</script>

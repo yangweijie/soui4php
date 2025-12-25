@@ -1,0 +1,29 @@
+//stamp:01dbaea756185f4d
+/*<------------------------------------------------------------------------------------------------->*/
+#define DEFINE_UIRES(name, type, file_path)\
+    name type file_path
+
+DEFINE_UIRES(XML_INIT,	UIDEF,	"uires\\xml\\init.xml")
+DEFINE_UIRES(dlg_main,	LAYOUT,	"uires\\xml\\dlg_main.xml")
+DEFINE_UIRES(page_imgmerge,	LAYOUT,	"uires\\xml\\page_imgmerge.xml")
+DEFINE_UIRES(page_folder,	LAYOUT,	"uires\\xml\\page_folder.xml")
+DEFINE_UIRES(page_codeline,	LAYOUT,	"uires\\xml\\page_codeline.xml")
+DEFINE_UIRES(page_2unicode,	LAYOUT,	"uires\\xml\\page_2unicode.xml")
+DEFINE_UIRES(page_folderscan,	LAYOUT,	"uires\\xml\\page_folderscan.xml")
+DEFINE_UIRES(page_md5,	LAYOUT,	"uires\\xml\\page_md5.xml")
+DEFINE_UIRES(page_about,	LAYOUT,	"uires\\xml\\page_about.xml")
+DEFINE_UIRES(page_window_spy,	LAYOUT,	"uires\\xml\\page_window_spy.xml")
+DEFINE_UIRES(syntax,	xml,	"uires\\xml\\syntax.xml")
+DEFINE_UIRES(menu_filetype,	xml,	"uires\\xml\\menu_filetype.xml")
+DEFINE_UIRES(png_page_icons,	IMG,	"uires\\image\\page_icons.png")
+DEFINE_UIRES(png_tab_main,	IMG,	"uires\\image\\tab_main.png")
+DEFINE_UIRES(png_spyhost,	IMG,	"uires\\image\\spyhost.png")
+DEFINE_UIRES(png_transbkgnd,	img.imagemerge,	"uires\\image\\image-merge\\transbkgnd.png")
+DEFINE_UIRES(png_foldericon,	img.codeline,	"uires\\image\\code-line\\folder.png")
+DEFINE_UIRES(png_tabskin,	img.codeline,	"uires\\image\\code-line\\tab_page.png")
+DEFINE_UIRES(png_scan,	img.folderscan,	"uires\\image\\folder-scan\\scan.png")
+DEFINE_UIRES(ICON_LOGO,	ICON,	"uires\\image\\soui.ico")
+DEFINE_UIRES(menuex_group,	SMENUEX,	"uires\\xml\\menu\\menuex_group.xml")
+DEFINE_UIRES(menuex_item,	SMENUEX,	"uires\\xml\\menu\\menuex_item.xml")
+DEFINE_UIRES(menuex_none,	SMENUEX,	"uires\\xml\\menu\\menuex_none.xml")
+DEFINE_UIRES(target,	CURSOR,	"uires\\cursor\\target.cur")

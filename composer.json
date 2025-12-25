@@ -1,0 +1,72 @@
+{
+    "name": "soui4php/soui4php",
+    "description": "PHP FFI bindings for SOUI4 GUI framework",
+    "type": "library",
+    "keywords": ["ffi", "gui", "soui", "desktop", "interface"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "SOUI4PHP Team",
+            "email": "team@soui4php.org"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-ffi": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "phpspec/prophecy": "^1.17"
+    },
+    "autoload": {
+        "psr-4": {
+            "SOUI4PHP\\": "src/",
+            "SOUI4PHP\\Core\\": "src/Core/",
+            "SOUI4PHP\\FFI\\": "src/FFI/",
+            "SOUI4PHP\\Events\\": "src/Events/",
+            "SOUI4PHP\\Resources\\": "src/Resources/",
+            "SOUI4PHP\\Exceptions\\": "src/Exceptions/",
+            "SOUI4PHP\\Utils\\": "src/Utils/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SOUI4PHP\\Tests\\": "tests/",
+            "SOUI4PHP\\Tests\\Core\\": "tests/Core/",
+            "SOUI4PHP\\Tests\\FFI\\": "tests/FFI/",
+            "SOUI4PHP\\Tests\\Events\\": "tests/Events/",
+            "SOUI4PHP\\Tests\\Resources\\": "tests/Resources/",
+            "SOUI4PHP\\Tests\\Exceptions\\": "tests/Exceptions/",
+            "SOUI4PHP\\Tests\\Utils\\": "tests/Utils/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "optimize-autoloader": true,
+        "platform-check": true
+    },
+    "scripts": {
+        "test": "php test_minimal.php",
+        "test-unit": "phpunit",
+        "test-coverage": "phpunit --coverage-html coverage",
+        "build": [
+            "rm -rf build/ dist/",
+            "mkdir -p cpp/build",
+            "cmake -B cpp/build -S cpp",
+            "cmake --build cpp/build"
+        ],
+        "rebuild": [
+            "composer run build",
+            "composer run test"
+        ],
+        "demo": "php demo_complete.php",
+        "demo-events": "php demo_events.php",
+        "demo-controls": "php test_controls_simple.php",
+        "demo-platform": "php test_platform_simple.php",
+        "verify": "php demo_complete.php",
+        "clean": "rm -rf build/ dist/",
+        "install": "composer install --no-dev --optimize-autoloader"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

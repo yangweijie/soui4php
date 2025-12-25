@@ -1,0 +1,22 @@
+//stamp:01dba45048a608f4
+/*<------------------------------------------------------------------------------------------------->*/
+#define DEFINE_UIRES(name, type, file_path)\
+    name type file_path
+
+DEFINE_UIRES(XML_INIT,	UIDEF,	"uires\\uidef\\init.xml")
+DEFINE_UIRES(XML_MAINWND,	LAYOUT,	"uires\\xml\\dlg_main.xml")
+DEFINE_UIRES(string,	values,	"uires\\values\\string.xml")
+DEFINE_UIRES(color,	values,	"uires\\values\\color.xml")
+DEFINE_UIRES(skin,	values,	"uires\\values\\skin.xml")
+DEFINE_UIRES(skin_125,	values,	"uires\\values\\skin_125.xml")
+DEFINE_UIRES(skin_150,	values,	"uires\\values\\skin_150.xml")
+DEFINE_UIRES(skin_200,	values,	"uires\\values\\skin_200.xml")
+DEFINE_UIRES(cn,	lang,	"uires\\lang\\lang_cn.xml")
+DEFINE_UIRES(en,	lang,	"uires\\lang\\lang_en.xml")
+DEFINE_UIRES(ICON_LOGO,	ICON,	"uires\\image\\soui.ico")
+DEFINE_UIRES(pic_100,	img,	"uires\\image\\pic_100.png")
+DEFINE_UIRES(pic_125,	img,	"uires\\image\\pic_125.png")
+DEFINE_UIRES(pic_150,	img,	"uires\\image\\pic_150.png")
+DEFINE_UIRES(pic_200,	img,	"uires\\image\\pic_200.png")
+DEFINE_UIRES(chat.9,	img,	"uires\\image\\chat.9.png")
+DEFINE_UIRES(menu_lang,	smenu,	"uires\\smenu\\menu_lang.xml")

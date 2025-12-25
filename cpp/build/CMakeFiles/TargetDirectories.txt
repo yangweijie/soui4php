@@ -1,0 +1,8 @@
+/Volumes/data/git/php/soui4php/cpp/build/CMakeFiles/soui_wrapper.dir
+/Volumes/data/git/php/soui4php/cpp/build/CMakeFiles/test.dir
+/Volumes/data/git/php/soui4php/cpp/build/CMakeFiles/edit_cache.dir
+/Volumes/data/git/php/soui4php/cpp/build/CMakeFiles/rebuild_cache.dir
+/Volumes/data/git/php/soui4php/cpp/build/CMakeFiles/list_install_components.dir
+/Volumes/data/git/php/soui4php/cpp/build/CMakeFiles/install.dir
+/Volumes/data/git/php/soui4php/cpp/build/CMakeFiles/install/local.dir
+/Volumes/data/git/php/soui4php/cpp/build/CMakeFiles/install/strip.dir
